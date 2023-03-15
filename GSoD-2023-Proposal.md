@@ -1,4 +1,4 @@
-#  Documenting FAIR Data Deposition with `deposits`
+# Documenting FAIR Data Deposition with `deposits`
 
 ## About your organization
 
@@ -6,52 +6,53 @@
 
 ## About your project
 
-An area rOpenSci has long supported is facilitating scientist's use uploading and using data in data repositories, historically through a suite of repository API clients.  [`deposits`](https://docs.ropensci.org/deposits/) is our latest endeavor to make this task easier by creating a common workflow and interface for data deposition. It is an R package developed by rOpenSci to serve as a common client for depositing, updating, and accessing research data in multiple generalist scientific repositories.  It has consolidated previous work developing client libraries for single repositories (Zenodo, Figshare, and Dryad). `deposits` allows users to manage the online storage and publication of data in these repositories using a simple set of common actions that abstract over the complexity of multiple APIs. It also integrates with the tooling and standards of the [Frictionless metadata framework](frictionlessdata.io/), allowing researchers to harmonize their metadata generation and publication within a single workflow. 
+rOpenSci has long supported scientists work with data repositories, especially facilitating open science practices of timely and well-documented deposition of scientific data for open publication. Historically we have done so through a suite of API clients, each working with a particular data repository.  [`deposits`](https://docs.ropensci.org/deposits/) is our latest endeavor to make this task easier by creating a common workflow and interface for data deposition. It is an R package developed by rOpenSci to serve as a common client for depositing, updating, and accessing research data in multiple generalist scientific repositories.  It has consolidated previous work developing client libraries for single repositories (Zenodo, Figshare, and Dryad). `deposits` allows users to manage the online storage and publication of data in these repositories using a simple set of common actions that abstract over the complexity of multiple APIs. It also integrates with the tooling and standards of the [Frictionless metadata framework](frictionlessdata.io/), allowing researchers to harmonize their metadata generation and publication within a single workflow.
 
 ### Your project’s problem
 
-While `deposits` consolidates the process of scientific data deposition to repositories, it is still a complex processes with documation scattered across many resources. Beyond the tasks handled and abstracted by `deposits`, (meta)data structures, repository selection, and data privacy are a few of the topics that need to be considered. We aim to create documentation for `deposits` that can act as one-stop tutorials for the process, including creating a data dictionary, creating the package metadata, and linking data to other scientific publications and artifacts. We also aim to create example repositories that show how to use `deposits` to create a data package that can be deposited in a repository.
+While `deposits` consolidates the process of scientific data deposition to repositories, it is still a complex processes with documation scattered across many resources. Beyond the tasks handled and abstracted by `deposits`, scientists must consider (meta)data structures, repository selection, and semantic linking and versioning in order to ensure that their data is Findable, Accessible, Interoperable and Reproducible (FAIR). We aim to create documentation for `deposits` that can act as one-stop tutorials for the process, including creating a data dictionary, creating the package metadata, and linking data to other scientific publications and artifacts. We also aim to create example repositories that show how to use `deposits` to create a data package that can be deposited in a repository.
 
 In addition, a core area of development for rOpenSci is the development of [multilingual resources for the R language](https://ropensci.org/multilingual-publishing/). We aim to develop both English and Spanish-language versions of this documentation
-
 
 ### Your project’s scope
 
 The tasks of this project are split into the following categories:
 
-With that.
-
-
- - Vignette creation: 
-    -   Creation of a core tutorial walking users through the steps of creating documentation, metadata in preparation for deposition, validation, then practice deposition using `deposits`
-    -   Creation of tutorial for creating automated workflows using CI to validate and publish data
-    -   Creation of a reference document/cheatsheet of metadata fields and their use in `deposits` and across repositories
- - Example repositories: Creation of example workflow repositories that represent common data structures and workflows 
-   - Deposition of a structured tabular data set
-   - Deposition of a mixed data / code repository
-   - Automated validation and deposition of reg regularly released data via continuous integration
+- Vignette creation:
+  - Creation of a core tutorial walking users through the steps of creating documentation, metadata in preparation for deposition, validation, then practice deposition using `deposits`
+  - Creation of tutorial for creating automated workflows using CI to validate and publish data
+  - Creation of a reference document/cheatsheet of metadata fields and their use in `deposits` and across repositories
+- Example repositories: Creation of example workflow repositories that represent common data structures and workflows
+  - Deposition of a structured tabular data set
+  - Deposition of a mixed data / code repository
+  - Automated validation and deposition of reg regularly released data via continuous integration
 - Translation of all these resources into Spanish (or English if initially written in Spanish)
 
 # How would we measure success?
 
- - We first measure success in key deliverables are met: the vignettes are added to the package website, and the example repositories are published.
- - Ultimate success will be measured by observing the deposition of data pacakges into scientific repositories that were uploaded using `deposits` as a workflow and that have complete, high-quality metadata.  We will be able to measure this by monitoring scientific repositories for records that inlcude opt-in tags indicating they use `deposits` and the Frictionless metadata format. We wil consider the project a success observing multiple such records from researchers not affiliated with this project. 
+- We first measure success in key deliverables are met: the vignettes are added to the package website, and the example repositories are published.
+- Ultimate success will be measured by observing the deposition of data pacakges into scientific repositories that were uploaded using `deposits` as a workflow and that have complete, high-quality metadata.  We will be able to measure this by monitoring scientific repositories for records that inlcude opt-in tags indicating they use `deposits` and the Frictionless metadata format. We wil consider the project a success observing multiple such records from researchers not affiliated with this project.
 
 ## Timeline
 
 We expect this project to take approximately six months, with the technical writer and translater working 5-10 hours per week.  The timeline is as follows:
 
-|Dates	| Action Items  |
-|-------|---------------|
-| 2023-06-01 | Project kick-off |
-| 2023-06-01 - 2023-07-31 | Vignette creation |
-| 2023-08-01 - 2023-09-30 | Example repository creation |
+| Dates                   | Action Items                 |
+| ----------------------- | ---------------------------- |
+| 2023-06-01              | Project kick-off             |
+| 2023-06-01 - 2023-07-31 | Vignette creation            |
+| 2023-08-01 - 2023-09-30 | Example repository creation  |
 | 2023-10-01 - 2023-12-31 | Translation of all resources |
-
 
 ## Project Budget
 
 
+| Budget item                                                     | Amount | Running Total | Notes/justifications                                               |
+| --------------------------------------------------------------- | ------ | ------------- | ------------------------------------------------------------------ |
+| Technical Writer                                                | 6000   | 6000          | Experienced technical writer from lower-middle-income country      |
+| Translator                                                      | 3000   | 9000          | Experienced translator from lower-middle-income country            |
+| Project manager: direct and review updates to the documentation | 2000   | 11000         | Experienced project manager and developer from high-income country |
+| Administration                                                  | 880    | 11880         | 8% Administrative fees through Open Collective                     |
 
 # Additional information
 
