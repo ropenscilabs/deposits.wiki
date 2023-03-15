@@ -6,11 +6,11 @@
 
 ## About your project
 
-rOpenSci has long supported scientists work with data repositories, especially facilitating open science practices of timely and well-documented deposition of scientific data for open publication. Historically we have done so through a suite of API clients, each working with a particular data repository.  [`deposits`](https://docs.ropensci.org/deposits/) is our latest endeavor to make this task easier by creating a common workflow and interface for data deposition. It is an R package developed by rOpenSci to serve as a common client for depositing, updating, and accessing research data in multiple generalist scientific repositories.  It has consolidated previous work developing client libraries for single repositories (Zenodo, Figshare, and Dryad). `deposits` allows users to manage the online storage and publication of data in these repositories using a simple set of common actions that abstract over the complexity of multiple APIs. It also integrates with the tooling and standards of the [Frictionless metadata framework](frictionlessdata.io/), allowing researchers to harmonize their metadata generation and publication within a single workflow.
+rOpenSci has long supported scientists' work with data repositories, especially facilitating open science practices of timely and well-documented deposition of scientific data for open publication. Historically we have done so through a suite of API clients, each working with a particular data repository.  [`deposits`](https://docs.ropensci.org/deposits/) is our latest endeavor to make this task easier by creating a common workflow and interface for data deposition. It is an R package developed by rOpenSci to serve as a common client for depositing, updating, and accessing research data in multiple generalist scientific repositories.  It has consolidated previous work developing client libraries for single repositories (Zenodo, Figshare, and Dryad). `deposits` allows users to manage the online storage and publication of data in these repositories using a simple set of common actions that abstract over the complexity of multiple APIs. It also integrates with the tooling and standards of the [Frictionless metadata framework](frictionlessdata.io/), allowing researchers to harmonize their metadata generation and publication within a single workflow.
 
 ### Your project’s problem
 
-While `deposits` consolidates the process of scientific data deposition to repositories, it is still a complex processes with documation scattered across many resources. Beyond the tasks handled and abstracted by `deposits`, scientists must consider (meta)data structures, repository selection, and semantic linking and versioning in order to ensure that their data is Findable, Accessible, Interoperable and Reproducible (FAIR). We aim to create documentation for `deposits` that can act as one-stop tutorials for the process, including creating a data dictionary, creating the package metadata, and linking data to other scientific publications and artifacts. We also aim to create example repositories that show how to use `deposits` to create a data package that can be deposited in a repository.
+While `deposits` consolidates the process of scientific data deposition to repositories, it is still a complex process with documentation scattered across many resources. Beyond the tasks handled and abstracted by `deposits`, scientists must consider (meta)data structures, repository selection, and semantic linking and versioning in order to ensure that their data is Findable, Accessible, Interoperable, and Reproducible (FAIR). We aim to create documentation for `deposits` that can act as one-stop tutorials for the process, including creating a data dictionary, creating the package metadata, and linking data to other scientific publications and artifacts. We also aim to create example repositories that show how to use `deposits` to create a data package that can be deposited in a repository.
 
 In addition, a core area of development for rOpenSci is the development of [multilingual resources for the R language](https://ropensci.org/multilingual-publishing/). We aim to develop both English and Spanish-language versions of this documentation
 
@@ -19,23 +19,23 @@ In addition, a core area of development for rOpenSci is the development of [mult
 The tasks of this project are split into the following categories:
 
 - Vignette creation:
-  - Creation of a core tutorial walking users through the steps of creating documentation, metadata in preparation for deposition, validation, then practice deposition using `deposits`
-  - Creation of tutorial for creating automated workflows using CI to validate and publish data
+  - Creation of a core tutorial walking users through the steps of creating documentation and metadata in preparation for deposition, validation, then practice deposition using `deposits`
+  - Creation of a tutorial for creating automated workflows using CI to validate and publish data
   - Creation of a reference document/cheatsheet of metadata fields and their use in `deposits` and across repositories
 - Example repositories: Creation of example workflow repositories that represent common data structures and workflows
   - Deposition of a structured tabular data set
-  - Deposition of a mixed data / code repository
+  - Deposition of a mixed data/code repository
   - Automated validation and deposition of reg regularly released data via continuous integration
 - Translation of all these resources into Spanish (or English if initially written in Spanish)
 
 # How would we measure success?
 
-- We first measure success in key deliverables are met: the vignettes are added to the package website, and the example repositories are published.
-- Ultimate success will be measured by observing the deposition of data pacakges into scientific repositories that were uploaded using `deposits` as a workflow and that have complete, high-quality metadata.  We will be able to measure this by monitoring scientific repositories for records that inlcude opt-in tags indicating they use `deposits` and the Frictionless metadata format. We wil consider the project a success observing multiple such records from researchers not affiliated with this project.
+- We first measure success by meeting key deliverables: the vignettes are added to the package website, and the example repositories are published.
+- Ultimate success will be measured by observing the deposition of data packages into scientific repositories that were uploaded using `deposits` as a workflow and that have complete, high-quality metadata.  We will be able to measure this by monitoring scientific repositories for records that include opt-in tags indicating they use `deposits` and the Frictionless metadata format. We will consider the project a success observing multiple such records from researchers not affiliated with this project.
 
 ## Timeline
 
-We expect this project to take approximately six months, with the technical writer and translater working 5-10 hours per week.  The timeline is as follows:
+We expect this project to take approximately six months, with the technical writer and translator working 5-10 hours per week during their work phases.  The timeline is as follows:
 
 | Dates                   | Action Items                 |
 | ----------------------- | ---------------------------- |
@@ -56,6 +56,6 @@ We expect this project to take approximately six months, with the technical writ
 
 # Additional information
 
-*Previous experience with technical writers or documentation*: rOpenSci core members Maëlle Salmon and Noam Ross have been the primary authors of the rOpenSci Package Development Guide, a broadly used resource for R package development and maintenance.  rOpenSci worked with contract technical writers for the development of our [Community Contributing Guide](https://contributing.ropensci.org/), and professional translators for thet translation of our Package Development Guide into Spanish.
+*Previous experience with technical writers or documentation*: rOpenSci core members Maëlle Salmon and Noam Ross have been the primary authors of the rOpenSci Package Development Guide, a broadly used resource for R package development and maintenance.  rOpenSci worked with contract technical writers for the development of our [Community Contributing Guide](https://contributing.ropensci.org/), and professional translators for the translation of our Package Development Guide into Spanish.
 
 *Previous participation in Season of Docs, Google Summer of Code, or others:* rOpenSci participated in Google Summer of Code for the development of some of our [initial scientific database projects on biodiversity](https://www.google-melange.com/archive/gsoc/2012/orgs/rproject/projects/vijaybarve.html)
