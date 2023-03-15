@@ -27,6 +27,7 @@ The tasks of this project are split into the following categories:
   - Deposition of a mixed data/code repository
   - Automated validation and deposition of reg regularly released data via continuous integration
 - Translation of all these resources into Spanish (or English if initially written in Spanish)
+- Writing blog posts announcing and summarizing each resource as they are published
 
 # How would we measure success?
 
@@ -40,9 +41,9 @@ We expect this project to take approximately six months, with the technical writ
 | Dates                   | Action Items                 |
 | ----------------------- | ---------------------------- |
 | 2023-06-01              | Project kick-off             |
-| 2023-06-01 - 2023-07-31 | Vignette creation            |
-| 2023-08-01 - 2023-09-30 | Example repository creation  |
-| 2023-10-01 - 2023-12-31 | Translation of all resources |
+| 2023-06-01 - 2023-07-31 | Vignette creation (and post #1)            |
+| 2023-08-01 - 2023-09-30 | Example repository creation  (and post #2) |
+| 2023-10-01 - 2023-12-31 | Translation of all resources (and post #3) |
 
 ## Project Budget
 
