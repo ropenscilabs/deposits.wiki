@@ -25,7 +25,7 @@ The tasks of this project are split into the following categories:
 - Example repositories: Creation of example workflow repositories that represent common data structures and workflows
   - Deposition of a structured tabular data set
   - Deposition of a mixed data/code repository
-  - Automated validation and deposition of reg regularly released data via continuous integration
+  - Automated validation and deposition of regularly released data via continuous integration
 - Translation of all these resources into Spanish (or English if initially written in Spanish)
 - Writing blog posts announcing and summarizing each resource as they are published
 
