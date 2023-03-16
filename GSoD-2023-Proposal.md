@@ -6,7 +6,7 @@
 
 ## About your project
 
-rOpenSci has long supported scientists' work with data repositories, especially facilitating open science practices of timely and well-documented deposition of scientific data for open publication. Historically we have done so through a suite of API clients, each working with a particular data repository.  [`deposits`](https://docs.ropensci.org/deposits/) is our latest endeavor to make this task easier by creating a common workflow and interface for data deposition. It is an R package developed by rOpenSci to serve as a common client for depositing, updating, and accessing research data in multiple generalist scientific repositories.  It has consolidated previous work developing client libraries for single repositories (Zenodo, Figshare, and Dryad). `deposits` allows users to manage the online storage and publication of data in these repositories using a simple set of common actions that abstract over the complexity of multiple APIs. It also integrates with the tooling and standards of the [Frictionless metadata framework](frictionlessdata.io/), allowing researchers to harmonize their metadata generation and publication within a single workflow.
+rOpenSci has long supported scientists' work with data repositories, especially facilitating open science practices of timely and well-documented deposition of scientific data for open publication.  This is an area of importance to our user community, as evidenced by [high engagement in activities on this topic](https://ropensci.org/blog/2023/01/12/multilingual-publishing-en/). Historically we have done so through a suite of API clients, each working with a particular data repository.  [`deposits`](https://docs.ropensci.org/deposits/) is our latest endeavor to make this task easier by creating a common workflow and interface for data deposition. It is an R package developed by rOpenSci, led by core member Mark Padgham, to serve as a common client for depositing, updating, and accessing research data in multiple generalist scientific repositories.  It has consolidated previous work developing client libraries for single repositories (Zenodo, Figshare, and Dryad). `deposits` allows users to manage the online storage and publication of data in these repositories using a simple set of common actions that abstract over the complexity of multiple APIs. It also integrates with the tooling and standards of the [Frictionless metadata framework](frictionlessdata.io/), allowing researchers to harmonize their metadata generation and publication within a single workflow.
 
 ### Your project’s problem
 
@@ -26,27 +26,29 @@ The tasks of this project are split into the following categories:
   - Deposition of a structured tabular data set;
   - Deposition of a mixed data/code repository;
   - Automated validation and deposition of regularly released data via continuous integration.
+- Beta-testing documentation with scientists and collecting feedback on clarity, usability, and completeness.
 - Translation of all these resources into Spanish (or English if initially written in Spanish).
 - Writing blog posts announcing and summarizing each resource as they are published.
 
 # How would we measure success?
 
 - We first measure success by meeting key deliverables: the vignettes are added to the package website, and the example repositories are published.
+- Secondly, we measure success by ensuring that our documentation is usable and consolidates the information scientists need in order to perform the tasks.  To test this, we will reach out to scientists to beta-test the documentation. We will ask several first-time users to use the tutorials to walk the process to publish their real data. We will collect feedback on what was unclear and what information they needed to look up in other sources in order to complete the process. We will use this to revise the documentation.
 - Ultimate success will be measured by observing the deposition of data packages into scientific repositories that were uploaded using `deposits` as a workflow and that have complete, high-quality metadata.  We will be able to measure this by monitoring scientific repositories for records that include opt-in tags indicating they use `deposits` and the Frictionless metadata format. We will consider the project a success observing multiple such records from researchers not affiliated with this project.
 
 ## Timeline
 
 We expect this project to take approximately six months, with the technical writer and translator working 5-10 hours per week during their work phases.  The timeline is as follows:
 
-| Dates                   | Action Items                 |
-| ----------------------- | ---------------------------- |
-| 2023-06-01              | Project kick-off             |
-| 2023-06-01 - 2023-07-31 | Vignette creation (and post #1)            |
-| 2023-08-01 - 2023-09-30 | Example repository creation  (and post #2) |
-| 2023-10-01 - 2023-12-31 | Translation of all resources (and post #3) |
+| Dates                   | Action Items                                |
+| ----------------------- | ------------------------------------------- |
+| 2023-06-01              | Project kick-off                            |
+| 2023-06-01 - 2023-07-31 | Vignette creation (and post #1)             |
+| 2023-08-01 - 2023-09-30 | Example repository creation  (and post #2)  |
+| 2023-09-01 - 2023-09-30 | Beta-testing, feedback collection, revision |
+| 2023-10-01 - 2023-12-31 | Translation of all resources (and post #3)  |
 
 ## Project Budget
-
 
 | Budget item                                                     | Amount | Running Total | Notes/justifications                                               |
 | --------------------------------------------------------------- | ------ | ------------- | ------------------------------------------------------------------ |
