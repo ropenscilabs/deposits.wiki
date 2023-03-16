@@ -19,15 +19,15 @@ In addition, a core area of development for rOpenSci is the development of [mult
 The tasks of this project are split into the following categories:
 
 - Vignette creation:
-  - Creation of a core tutorial walking users through the steps of creating documentation and metadata in preparation for deposition, validation, then practice deposition using `deposits`
-  - Creation of a tutorial for creating automated workflows using CI to validate and publish data
-  - Creation of a reference document/cheatsheet of metadata fields and their use in `deposits` and across repositories
+  - Creation of a core tutorial walking users through the steps of creating documentation and metadata in preparation for deposition, validation, then practice deposition using `deposits`;
+  - Creation of a tutorial for creating automated workflows using CI to validate and publish data;
+  - Creation of a reference document/cheatsheet of metadata fields and their use in `deposits` and across repositories.
 - Example repositories: Creation of example workflow repositories that represent common data structures and workflows
-  - Deposition of a structured tabular data set
-  - Deposition of a mixed data/code repository
-  - Automated validation and deposition of regularly released data via continuous integration
-- Translation of all these resources into Spanish (or English if initially written in Spanish)
-- Writing blog posts announcing and summarizing each resource as they are published
+  - Deposition of a structured tabular data set;
+  - Deposition of a mixed data/code repository;
+  - Automated validation and deposition of regularly released data via continuous integration.
+- Translation of all these resources into Spanish (or English if initially written in Spanish).
+- Writing blog posts announcing and summarizing each resource as they are published.
 
 # How would we measure success?
 
