@@ -21,6 +21,7 @@ The tasks of this project are split into the following categories:
 - Vignette creation:
   - Creation of a core tutorial walking users through the steps of creating documentation and metadata in preparation for deposition, validation, then practice deposition using `deposits`;
   - Creation of a tutorial for creating automated workflows using CI to validate and publish data;
+  - Creation of a tutorial for retrieving data from a multiple repositories for analysis.
   - Creation of a reference document/cheatsheet of metadata fields and their use in `deposits` and across repositories.
 - Example repositories: Creation of example workflow repositories that represent common data structures and workflows
   - Deposition of a structured tabular data set;
@@ -50,15 +51,15 @@ We expect this project to take approximately six months, with the technical writ
 
 ## Project Budget
 
-| Budget item                                                     | Amount | Running Total | Notes/justifications                                               |
-| --------------------------------------------------------------- | ------ | ------------- | ------------------------------------------------------------------ |
-| Technical Writer                                                | 6000   | 6000          | Experienced technical writer from lower-middle-income country      |
-| Translator                                                      | 3000   | 9000          | Experienced translator from lower-middle-income country            |
-| Project manager: direct and review updates to the documentation | 2000   | 11000         | Experienced project manager and developer from high-income country |
-| Administration                                                  | 880    | 11880         | 8% Administrative fees through Open Collective                     |
+| Budget item                                                     | Amount | Running Total | Notes/justifications                                   |
+| --------------------------------------------------------------- | ------ | ------------- | ------------------------------------------------------ |
+| Technical Writer                                                | 7500   | 7500          | Pay at $50/hr for 150 hrs (~7.5 hrs/week for 20 weeks) |
+| Translator                                                      | 3000   | 10500         | Pay at $50/hr for 60 hrs (~7.5 hrs/week for 8 weeks)  |
+| Project manager: direct and review updates to the documentation | 2000   | 12500         | Pay at $80/hr for 25 hrs                               |
+| Administration                                                  | 875    | 13375         | 8% Administrative fees through Open Collective         |
 
 # Additional information
 
-*Previous experience with technical writers or documentation*: rOpenSci core members Maëlle Salmon and Noam Ross have been the primary authors of the rOpenSci Package Development Guide, a broadly used resource for R package development and maintenance.  rOpenSci worked with contract technical writers for the development of our [Community Contributing Guide](https://contributing.ropensci.org/). We are working with professional translators to create a Spanish-langauge version of our Package Development Guide. For this,  we are developing an [AI-assisted translation tools ](https://ropensci.org/blog/2023/01/12/multilingual-publishing-en/) specifically for technical documents, that reduces translator effort while keeping a human-in-the-loop workflow to improve quality and harness translator expertise and domain-specific vocabulary.
+*Previous experience with technical writers or documentation*: rOpenSci core members Maëlle Salmon and Noam Ross have been the primary authors of the rOpenSci Package Development Guide, a broadly used resource for R package development and maintenance.  rOpenSci has worked with contract technical writers for the development of our [Community Contributing Guide](https://contributing.ropensci.org/). We are working with professional translators to create a Spanish-langauge version of our Package Development Guide. For this,  we are developing an [AI-assisted translation toolchain](https://ropensci.org/blog/2023/01/12/multilingual-publishing-en/) specifically for technical documents, that reduces translator effort while keeping a human-in-the-loop workflow to improve quality and harness translator expertise and domain-specific vocabulary.
 
-*Previous participation in Season of Docs, Google Summer of Code, or others:* rOpenSci participated in Google Summer of Code for the development of some of our [initial scientific database projects on biodiversity](https://www.google-melange.com/archive/gsoc/2012/orgs/rproject/projects/vijaybarve.html)
+*Previous participation in Season of Docs, Google Summer of Code, or others:* rOpenSci participated in Google Summer of Code for the development of one of our [initial scientific database projects on accesssing biodiversity data](https://www.google-melange.com/archive/gsoc/2012/orgs/rproject/projects/vijaybarve.html).
